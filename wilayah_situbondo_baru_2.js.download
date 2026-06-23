@@ -1,0 +1,1 @@
+var json_wilayah_situbondo_baru_2 = {"type":"FeatureCollection","name":"wilayah_situbondo_baru_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Nama_Tempat":"p2s3"},"geometry":{"type":"Point","coordinates":[0.028632025963229,-0.010269199836588]}}]}
